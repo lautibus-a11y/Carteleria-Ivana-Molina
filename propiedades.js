@@ -24,7 +24,8 @@ const properties = [
             "assets/alquiler/casas-quintas/castaneda-235/Castanieda_3(1).webp",
             "assets/alquiler/casas-quintas/castaneda-235/Castanieda_6(1).webp",
             "assets/alquiler/casas-quintas/castaneda-235/Castanieda_7(1).webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-2",
@@ -46,7 +47,8 @@ const properties = [
             "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_3.webp",
             "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_4.webp",
             "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-3",
@@ -68,7 +70,8 @@ const properties = [
             "assets/alquiler/departamentos/Departamento rio de janeiro/wm_2.webp",
             "assets/alquiler/departamentos/Departamento rio de janeiro/wm_3.webp",
             "assets/alquiler/departamentos/Departamento rio de janeiro/wm_4.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-4",
@@ -90,7 +93,8 @@ const properties = [
             "assets/alquiler/departamentos/DEPTO-CANNING/3.webp",
             "assets/alquiler/departamentos/DEPTO-CANNING/4.webp",
             "assets/alquiler/departamentos/DEPTO-CANNING/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-5",
@@ -112,7 +116,8 @@ const properties = [
             "assets/alquiler/locales/Galpon-Pontevedra/limpia_05_WhatsApp_Image_2026-10-16_at_11_18_55__1_.jpg",
             "assets/alquiler/locales/Galpon-Pontevedra/limpia_01_WhatsApp_Image_2026-05-11_at_16_51_34__1_.jpg",
             "assets/alquiler/locales/Galpon-Pontevedra/limpia_10_WhatsApp_Image_2026-10-16_at_11_18_56__2_.jpg"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-6",
@@ -134,7 +139,8 @@ const properties = [
             "assets/venta/casas-quinta/carlos-tejedor-caseros/3.webp",
             "assets/venta/casas-quinta/carlos-tejedor-caseros/4.webp",
             "assets/venta/casas-quinta/carlos-tejedor-caseros/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-7",
@@ -156,7 +162,8 @@ const properties = [
             "assets/venta/casas-quinta/casa-quinta-california-5900/3.webp",
             "assets/venta/casas-quinta/casa-quinta-california-5900/4.webp",
             "assets/venta/casas-quinta/casa-quinta-california-5900/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-8",
@@ -178,7 +185,8 @@ const properties = [
             "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_4(1).webp",
             "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_2.webp",
             "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_3.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-9",
@@ -200,7 +208,8 @@ const properties = [
             "assets/venta/casas-quinta/Castro-646/2_diseno_sin_titulo.webp",
             "assets/venta/casas-quinta/Castro-646/3_diseno_sin_titulo.webp",
             "assets/venta/casas-quinta/Castro-646/4_diseno_sin_titulo.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-10",
@@ -222,7 +231,8 @@ const properties = [
             "assets/venta/casas-quinta/Ceretti_1300/Ceretti 1300 retocadas y marca de agua_3.webp",
             "assets/venta/casas-quinta/Ceretti_1300/Ceretti 1300 retocadas y marca de agua_4.webp",
             "assets/venta/casas-quinta/Ceretti_1300/Ceretti 1300 retocadas y marca de agua_5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-11",
@@ -244,7 +254,8 @@ const properties = [
             "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/3.webp",
             "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/4.webp",
             "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-12",
@@ -266,7 +277,8 @@ const properties = [
             "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/3.webp",
             "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/4.webp",
             "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-13",
@@ -288,7 +300,8 @@ const properties = [
             "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_3.webp",
             "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_4.webp",
             "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-14",
@@ -327,7 +340,8 @@ const properties = [
             "assets/propiedades_de_presentacion/Cosquin_--_1120/limpia_19_19.jpg",
             "assets/propiedades_de_presentacion/Cosquin_--_1120/limpia_20_20.jpg"
         ],
-        "descripcion": "Casa quinta sobre lote de 1.347 m² con gran parque, pileta de 8x4 con solárium y sistema de riego. 3 dormitorios (1 en suite), living-comedor integrados, galería con parrilla y cochera para 3 autos. Apta crédito hipotecario."
+        "descripcion": "Casa quinta sobre lote de 1.347 m² con gran parque, pileta de 8x4 con solárium y sistema de riego. 3 dormitorios (1 en suite), living-comedor integrados, galería con parrilla y cochera para 3 autos. Apta crédito hipotecario.",
+        "destacada": true
     },
     {
         "id": "prop-15",
@@ -349,7 +363,8 @@ const properties = [
             "assets/venta/casas-quinta/COSQUIN 1400-Casa Quinta En Ven/COSQUIN 1400-Casa Quinta En Vent-3.webp",
             "assets/venta/casas-quinta/COSQUIN 1400-Casa Quinta En Ven/COSQUIN 1400-Casa Quinta En Vent-4.webp",
             "assets/venta/casas-quinta/COSQUIN 1400-Casa Quinta En Ven/COSQUIN 1400-Casa Quinta En Vent-5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-16",
@@ -371,7 +386,8 @@ const properties = [
             "assets/venta/casas-quinta/Gibraltar-1-pontevedra/3.webp",
             "assets/venta/casas-quinta/Gibraltar-1-pontevedra/4.webp",
             "assets/venta/casas-quinta/Gibraltar-1-pontevedra/5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-17",
@@ -393,7 +409,8 @@ const properties = [
             "assets/venta/casas-quinta/Gibraltar-2-pontevedra/wm_Gibraltar 203_2.webp",
             "assets/venta/casas-quinta/Gibraltar-2-pontevedra/4.png",
             "assets/venta/casas-quinta/Gibraltar-2-pontevedra/wm_Gibraltar 204_5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-18",
@@ -415,7 +432,8 @@ const properties = [
             "assets/venta/casas-quinta/girardot-1345/2 (3).webp",
             "assets/venta/casas-quinta/girardot-1345/3.webp",
             "assets/venta/casas-quinta/girardot-1345/4.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-19",
@@ -437,7 +455,8 @@ const properties = [
             "assets/venta/casas-quinta/Juan Pio Gana 4400/Juan pio gana_WhatsApp Image 2026-02-18 at 10.17.41 (1).jpeg",
             "assets/venta/casas-quinta/Juan Pio Gana 4400/Juan pio gana_WhatsApp Image 2026-02-18 at 10.17.36.jpeg",
             "assets/venta/casas-quinta/Juan Pio Gana 4400/Juan pio gana_WhatsApp Image 2026-02-18 at 10.17.37.jpeg"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-20",
@@ -459,7 +478,8 @@ const properties = [
             "assets/venta/casas-quinta/Leopardi al 5800/Leopardi al 5800_3.webp",
             "assets/venta/casas-quinta/Leopardi al 5800/Leopardi al 5800_4.webp",
             "assets/venta/casas-quinta/Leopardi al 5800/Leopardi al 5800_5.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-21",
@@ -481,7 +501,8 @@ const properties = [
             "assets/venta/casas-quinta/Manuel Castro - 775/wm_limpia_16_WhatsApp_Image_2026-10-26_at_18_09_09__1_.jpg",
             "assets/venta/casas-quinta/Manuel Castro - 775/wm_limpia_02_WhatsApp_Image_2026-10-26_at_18_09_12__1_.jpg",
             "assets/venta/casas-quinta/Manuel Castro - 775/wm_limpia_07_WhatsApp_Image_2026-10-26_at_18_09_05__1_.jpg"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-22",
@@ -503,7 +524,8 @@ const properties = [
             "assets/venta/casas-quinta/Urien-casa-quinta-20-de-junio/2.webp",
             "assets/venta/casas-quinta/Urien-casa-quinta-20-de-junio/3.webp",
             "assets/venta/casas-quinta/Urien-casa-quinta-20-de-junio/4.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-23",
@@ -525,7 +547,8 @@ const properties = [
             "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_3.jpg",
             "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_4.jpg",
             "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_5.jpg"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-24",
@@ -547,7 +570,8 @@ const properties = [
             "assets/venta/casas-quinta/departamento-independiente-la-rosalia/Toque de Nitidez Temperatura (1).webp",
             "assets/venta/casas-quinta/departamento-independiente-la-rosalia/wm_WhatsApp Image 2026-09-23 at 16.22.49 (1).webp",
             "assets/venta/casas-quinta/departamento-independiente-la-rosalia/Toque de Nitidez y Temperatura (1).webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-25",
@@ -569,7 +593,8 @@ const properties = [
             "assets/venta/casas-quinta/propiedad-de-6-ambientes-caseros/2.webp",
             "assets/venta/casas-quinta/propiedad-de-6-ambientes-caseros/3.webp",
             "assets/venta/casas-quinta/propiedad-de-6-ambientes-caseros/4.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-26",
@@ -591,7 +616,8 @@ const properties = [
             "assets/venta/casas-quinta/QUINTA EL MAESTRO/QUINTA EL MAESTRO_4.webp",
             "assets/venta/casas-quinta/QUINTA EL MAESTRO/QUINTA EL MAESTRO_5.webp",
             "assets/venta/casas-quinta/QUINTA EL MAESTRO/QUINTA EL MAESTRO_6.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-27",
@@ -631,7 +657,8 @@ const properties = [
             "assets/propiedades_de_presentacion/Cassafouth_--_541/limpia_19_Cassafouth_541_WhatsApp_Image_2026-10-05_at_5_34_21_PM__2_.jpg",
             "assets/propiedades_de_presentacion/Cassafouth_--_541/limpia_20_Cassafouth_541_WhatsApp_Image_2026-10-05_at_5_34_21_PM__3_.jpg"
         ],
-        "descripcion": "Diseño moderno de categoría con 9 años de antigüedad sobre lote de 1.500 m² y 285 m² cubiertos. Living con salamandra, cocina equipada, quincho integrado con parrilla, 2 dormitorios (suite con vestidor), pileta de 8x2 con hidromasaje y amplio parque perimetrado."
+        "descripcion": "Diseño moderno de categoría con 9 años de antigüedad sobre lote de 1.500 m² y 285 m² cubiertos. Living con salamandra, cocina equipada, quincho integrado con parrilla, 2 dormitorios (suite con vestidor), pileta de 8x2 con hidromasaje y amplio parque perimetrado.",
+        "destacada": true
     },
     {
         "id": "prop-28",
@@ -657,7 +684,8 @@ const properties = [
             "assets/propiedades_de_presentacion/AGUAPEY_--_VENTA/limpia_06_6.jpg",
             "assets/propiedades_de_presentacion/AGUAPEY_--_VENTA/limpia_07_7.jpg"
         ],
-        "descripcion": "Hermosa propiedad de 8 años de antigüedad sobre lote de 1.316 m² cercado y parquizado. 114 m² cubiertos en doble pared de ladrillo visto, aberturas DVH, ambiente integrado con salamandra, suite con vestidor, galería semicubierta/quincho. Apta crédito hipotecario."
+        "descripcion": "Hermosa propiedad de 8 años de antigüedad sobre lote de 1.316 m² cercado y parquizado. 114 m² cubiertos en doble pared de ladrillo visto, aberturas DVH, ambiente integrado con salamandra, suite con vestidor, galería semicubierta/quincho. Apta crédito hipotecario.",
+        "destacada": true
     },
     {
         "id": "prop-29",
@@ -679,7 +707,8 @@ const properties = [
             "assets/venta/casas-quinta/la-rosalia-simona/1.webp",
             "assets/venta/casas-quinta/la-rosalia-simona/13 (1).webp",
             "assets/venta/casas-quinta/la-rosalia-simona/2.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-30",
@@ -701,7 +730,8 @@ const properties = [
             "assets/venta/departamentos/Depto av rivadavia 14600/WhatsApp Image 2026-09-08 at 3.12.42 PM (2).webp",
             "assets/venta/departamentos/Depto av rivadavia 14600/WhatsApp Image 2026-09-08 at 3.12.42 PM (3).webp",
             "assets/venta/departamentos/Depto av rivadavia 14600/WhatsApp Image 2026-09-08 at 3.12.42 PM (4).webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-31",
@@ -723,7 +753,8 @@ const properties = [
             "assets/venta/terrenos/Cassafousth-terreno/Cassafousth_3.webp",
             "assets/venta/terrenos/Cassafousth-terreno/Cassafousth_5.webp",
             "assets/venta/terrenos/Cassafousth-terreno/Cassafousth_6.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-32",
@@ -742,7 +773,8 @@ const properties = [
         "imagenes": [
             "assets/venta/terrenos/Alejo-Castex/Terreno-alejo-castex-portada.webp",
             "assets/venta/terrenos/Alejo-Castex/Terreno-Alejo-Castex-1.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-33",
@@ -776,7 +808,8 @@ const properties = [
             "assets/propiedades_de_presentacion/Camilo_torres_--_y_manuel_rico/limpia_14_WhatsApp_Image_2026-10-16_at_16_26_56__1_.jpg",
             "assets/propiedades_de_presentacion/Camilo_torres_--_y_manuel_rico/limpia_15_WhatsApp_Image_2026-10-16_at_16_26_56.jpg"
         ],
-        "descripcion": "Excelente lote de aproximadamente 1.100 m² en intersección de Camilo Torres y Manuel Rico, zona tranquila y en crecimiento. Estudio técnico y factibilidad de subdivisión aprobada por agrimensor según zonificación."
+        "descripcion": "Excelente lote de aproximadamente 1.100 m² en intersección de Camilo Torres y Manuel Rico, zona tranquila y en crecimiento. Estudio técnico y factibilidad de subdivisión aprobada por agrimensor según zonificación.",
+        "destacada": true
     },
     {
         "id": "prop-34",
@@ -798,7 +831,8 @@ const properties = [
             "assets/venta/terrenos/Cosme--Terreno-en-venta/Cosme-Terreno_4.webp",
             "assets/venta/terrenos/Cosme--Terreno-en-venta/Cosme-Terreno_5.webp",
             "assets/venta/terrenos/Cosme--Terreno-en-venta/Cosme-Terreno_7.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-35",
@@ -817,7 +851,8 @@ const properties = [
         "imagenes": [
             "assets/venta/terrenos/Terreno_Venta_JuanCasacuberta_20DeJunio_LaMatanza/PORTADA-1.webp",
             "assets/venta/terrenos/Terreno_Venta_JuanCasacuberta_20DeJunio_LaMatanza/foto-2.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-36",
@@ -837,7 +872,8 @@ const properties = [
             "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--PORTADA--.webp",
             "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--1--.webp",
             "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--2--.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-37",
@@ -858,7 +894,8 @@ const properties = [
             "assets/venta/terrenos/Terreno_Venta_PabloCeretti_20DeJunio_LaMatanza/foto-3.webp",
             "assets/venta/terrenos/Terreno_Venta_PabloCeretti_20DeJunio_LaMatanza/foto-4.webp",
             "assets/venta/terrenos/Terreno_Venta_PabloCeretti_20DeJunio_LaMatanza/Ajustes de nitidez y temperatura.webp"
-        ]
+        ],
+        "destacada": false
     },
     {
         "id": "prop-38",
@@ -878,6 +915,7 @@ const properties = [
             "assets/venta/terrenos/Rio de janeiro terreno/wm_Portadariodejaneiroterreno.jpeg",
             "assets/venta/terrenos/Rio de janeiro terreno/wm_1terreno.jpeg",
             "assets/venta/terrenos/Rio de janeiro terreno/wm_2riodejaneiroterreno.jpeg"
-        ]
+        ],
+        "destacada": false
     }
 ];

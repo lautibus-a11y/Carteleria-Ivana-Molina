@@ -181,6 +181,21 @@
             z-index: 2 !important;
         }
 
+        .prop-destacada-badge {
+            position: absolute !important;
+            top: 12px !important;
+            left: 12px !important;
+            font-size: 11px !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.04em !important;
+            background: rgba(245, 158, 11, 0.95) !important;
+            color: #09090b !important;
+            padding: 4px 10px !important;
+            border-radius: 6px !important;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5) !important;
+            z-index: 2 !important;
+        }
+
         .prop-card-body {
             padding: 18px 20px 20px 20px !important;
             display: flex !important;
@@ -254,7 +269,7 @@
         .prop-card-footer {
             display: flex !important;
             align-items: center !important;
-            justify-content: space-between !important;
+            justify-content: flex-end !important;
             gap: 12px !important;
             padding-top: 14px !important;
             border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -315,6 +330,80 @@
             font-weight: 600 !important;
             box-shadow: 0 1px 3px rgba(0,0,0,0.3);
         }
+
+        /* ============================================================
+           SISTEMA DE APARIENCIA: MODO CLARO (ACTUAL) / MODO OSCURO (TECLA C)
+           ============================================================ */
+        /* Modo Claro (Estilo original blanco actual) */
+        footer {
+            background-color: #f4f4f5;
+            box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-top: 1px solid transparent;
+            transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        #prop-title {
+            color: #27272a;
+            transition: color 0.3s ease, opacity 0.5s ease;
+        }
+        #prop-location {
+            color: #52525b;
+            transition: color 0.3s ease, opacity 0.5s ease;
+        }
+        #prop-location svg {
+            color: #a1a1aa;
+            transition: color 0.3s ease;
+        }
+        #prop-features {
+            color: #71717a;
+            transition: color 0.3s ease, opacity 0.5s ease;
+        }
+        #prop-features svg {
+            color: #a1a1aa;
+            transition: color 0.3s ease;
+        }
+        .feature-highlight {
+            color: #3f3f46;
+            transition: color 0.3s ease;
+        }
+        .feature-highlight-icon {
+            color: #71717a;
+            transition: color 0.3s ease;
+        }
+        #prop-price {
+            color: #18181b;
+            transition: color 0.3s ease, opacity 0.5s ease;
+        }
+
+        /* Modo Oscuro (Identidad visual exacta de Carteleria Ivana Color Negro) */
+        body.theme-dark footer {
+            background-color: #121214 !important;
+            border-top: 1px solid #27272a !important;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.6) !important;
+        }
+        body.theme-dark #prop-title {
+            color: #ffffff !important;
+        }
+        body.theme-dark #prop-location {
+            color: #a1a1aa !important;
+        }
+        body.theme-dark #prop-location svg {
+            color: #a1a1aa !important;
+        }
+        body.theme-dark #prop-features {
+            color: #a1a1aa !important;
+        }
+        body.theme-dark #prop-features svg {
+            color: #a1a1aa !important;
+        }
+        body.theme-dark .feature-highlight {
+            color: #e4e4e7 !important;
+        }
+        body.theme-dark .feature-highlight-icon {
+            color: #a1a1aa !important;
+        }
+        body.theme-dark #prop-price {
+            color: #ffffff !important;
+        }
     </style>
 </head>
 <body class="h-screen w-screen flex flex-col relative">
@@ -355,11 +444,8 @@
                 Detalles
             </div>
         </div>
-        <div class="flex flex-col justify-center items-end">
-            <span id="prop-price" class="text-4xl font-light tracking-tight text-zinc-900 transition-opacity duration-500">
-                --
-            </span>
-        </div>
+        <!-- Elemento de precio oculto por solicitud -->
+        <span id="prop-price" class="hidden"></span>
     </footer>
 
     <!-- MENÚ DE ADMINISTRACIÓN OCULTO (TECLA B) -->
@@ -405,7 +491,7 @@
             <!-- Modal Footer con contador -->
             <div class="px-6 py-3 border-t border-zinc-800 bg-zinc-950/40 text-xs text-zinc-400 flex flex-col sm:flex-row justify-between items-center gap-2">
                 <span id="properties-count">0 propiedades</span>
-                <span>Atajos: <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">←</kbd> <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">→</kbd> fotos | <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">Espacio</kbd> pausar/reanudar | <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">B</kbd> buscador</span>
+                <span>Atajos: <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">←</kbd> <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">→</kbd> fotos | <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">Espacio</kbd> pausar/reanudar | <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">C</kbd> claro/oscuro | <kbd class="bg-zinc-800 px-1.5 py-0.5 rounded text-zinc-200">B</kbd> buscador</span>
             </div>
         </div>
     </div>
@@ -477,6 +563,10 @@
             const imgs = Array.isArray(rawImages) ? rawImages.filter(Boolean) : [];
             const dorms = (p.dormitorios && p.dormitorios !== '--' && p.dormitorios.trim() !== '') ? p.dormitorios : '';
 
+            const isDest = p.destacada === true ||
+                           imgs.some(img => img.includes('propiedades_de_presentacion')) ||
+                           ['prop-14', 'prop-27', 'prop-28', 'prop-33'].includes(p.id);
+
             return {
                 id: p.id || p.title || p.titulo || String(Math.random()),
                 title: p.title || p.titulo || 'Sin título',
@@ -490,17 +580,28 @@
                 price: p.price || p.precio || '--',
                 status: operacion,
                 images: imgs,
-                activa: p.activa !== false
+                activa: p.activa !== false,
+                destacada: isDest
             };
         }
 
-        // Cargar propiedades iniciales desde propiedades.js o fallback (solo propiedades activas de presentación)
+        /**
+         * Ordenar propiedades priorizando las destacadas en los primeros lugares de la reproducción
+         */
+        function sortPropsWithDestacadasFirst(list) {
+            if (!Array.isArray(list)) return [];
+            const destacadas = list.filter(p => p.destacada === true);
+            const otras = list.filter(p => p.destacada !== true);
+            return [...destacadas, ...otras];
+        }
+
+        // Cargar propiedades iniciales desde propiedades.js o fallback (priorizando destacadas primero)
         let rawInitialProps = (typeof properties !== 'undefined' && Array.isArray(properties) && properties.length > 0)
             ? properties
             : defaultProperties;
 
-        let propList = rawInitialProps.map(normalizeProp).filter(p => p.activa !== false);
-        let allCatalogProperties = [...propList]; // Solo propiedades activas de presentación
+        let propList = sortPropsWithDestacadasFirst(rawInitialProps.map(normalizeProp).filter(p => p.activa !== false));
+        let allCatalogProperties = [...propList];
 
         // Configuración de tiempos
         const TIME_PER_SLIDE = 7000; // 7 segundos por foto
@@ -656,16 +757,16 @@
                 }
                 if (prop.pileta) {
                     featuresHTML += `
-                        <span class="flex items-center gap-1.5 font-medium text-zinc-700">
-                            <svg class="w-4 h-4 text-zinc-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 20c1.5 0 2.5-1 4.5-1s3 1 4.5 1 3-1 4.5-1 3 1 4.5 1M3 16c1.5 0 2.5-1 4.5-1s3 1 4.5 1 3-1 4.5-1 3 1 4.5 1M7 15V6a2 2 0 012-2h1a2 2 0 012 2v9M7 9h5M7 13h5"></path></svg>
+                        <span class="flex items-center gap-1.5 font-medium feature-highlight text-zinc-700">
+                            <svg class="w-4 h-4 feature-highlight-icon text-zinc-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 20c1.5 0 2.5-1 4.5-1s3 1 4.5 1 3-1 4.5-1 3 1 4.5 1M3 16c1.5 0 2.5-1 4.5-1s3 1 4.5 1 3-1 4.5-1 3 1 4.5 1M7 15V6a2 2 0 012-2h1a2 2 0 012 2v9M7 9h5M7 13h5"></path></svg>
                             ${prop.pileta}
                         </span>
                     `;
                 }
                 if (prop.verde) {
                     featuresHTML += `
-                        <span class="flex items-center gap-1.5 font-medium text-zinc-700">
-                            <svg class="w-4 h-4 text-zinc-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 21v-7m0 0l-2-2m2 2l2-2M12 3a6 6 0 00-6 6c0 2.1 1.1 3.9 2.7 5h6.6c1.6-1.1 2.7-2.9 2.7-5a6 6 0 00-6-6z"></path></svg>
+                        <span class="flex items-center gap-1.5 font-medium feature-highlight text-zinc-700">
+                            <svg class="w-4 h-4 feature-highlight-icon text-zinc-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 21v-7m0 0l-2-2m2 2l2-2M12 3a6 6 0 00-6 6c0 2.1 1.1 3.9 2.7 5h6.6c1.6-1.1 2.7-2.9 2.7-5a6 6 0 00-6-6z"></path></svg>
                             ${prop.verde}
                         </span>
                     `;
@@ -946,6 +1047,16 @@
         }
 
         /**
+         * Alternar apariencia entre Modo Claro (blanco original) y Modo Oscuro (Color Negro)
+         */
+        function toggleTheme() {
+            const isDark = document.body.classList.toggle('theme-dark');
+            try {
+                localStorage.setItem('cartelera_theme', isDark ? 'dark' : 'light');
+            } catch(e) {}
+        }
+
+        /**
          * Lógica del Menú de Administración Oculto (Tecla B)
          */
         function openAdminModal() {
@@ -1042,6 +1153,7 @@
                             <span class="prop-badge ${badgeClass}">
                                 ${p.status}
                             </span>
+                            ${p.destacada ? `<span class="prop-destacada-badge">⭐ Destacada</span>` : ''}
                             ${p.images && p.images.length > 0 ? `<span class="prop-photos-count">📷 ${p.images.length} fotos</span>` : ''}
                         </div>
                         <div class="prop-card-body">
@@ -1054,7 +1166,6 @@
                             </div>
                             ${pillsHtml ? `<div class="prop-card-pills">${pillsHtml}</div>` : ''}
                             <div class="prop-card-footer">
-                                <span class="prop-card-price">${safePrice}</span>
                                 <span class="prop-card-action">
                                     <span>Proyectar</span>
                                     <svg style="width: 14px; height: 14px; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
@@ -1133,6 +1244,13 @@
                 return;
             }
 
+            // Tecla C: alternar entre modo claro y modo oscuro
+            if (e.key === 'c' || e.key === 'C') {
+                e.preventDefault();
+                toggleTheme();
+                return;
+            }
+
             // Tecla F: alternar pantalla completa
             if (e.key === 'f' || e.key === 'F') {
                 e.preventDefault();
@@ -1173,11 +1291,12 @@
                     if (json && Array.isArray(json.propiedades) && json.propiedades.length > 0) {
                         const normalizedList = json.propiedades.map(normalizeProp);
 
-                        // Filtrar únicamente las propiedades activas de presentación
+                        // Filtrar propiedades activas y priorizar las destacadas primero
                         const activeList = normalizedList.filter(p => p.activa === true);
                         if (activeList.length > 0) {
-                            propList = activeList;
-                            allCatalogProperties = activeList;
+                            const sortedList = sortPropsWithDestacadasFirst(activeList);
+                            propList = sortedList;
+                            allCatalogProperties = sortedList;
                         }
                     }
                 }
@@ -1190,6 +1309,14 @@
          * Inicializar la cartelera
          */
         async function initApp() {
+            // Recuperar preferencia de apariencia guardada (Modo Claro / Modo Oscuro)
+            try {
+                const savedTheme = localStorage.getItem('cartelera_theme');
+                if (savedTheme === 'dark') {
+                    document.body.classList.add('theme-dark');
+                }
+            } catch(e) {}
+
             resizeCanvas();
 
             // Cargar datos del catálogo completo en segundo plano

@@ -11,6 +11,7 @@ La cartelera está optimizada para controlarse fácilmente mediante teclado o co
 | Tecla / Acción | Función |
 | :--- | :--- |
 | **B** | **Abrir / Cerrar el menú de administración y selector de propiedades**. |
+| **C** | **Alternar apariencia visual** entre Modo Claro (Blanco original) y Modo Oscuro (Color Negro). |
 | **Barra Espaciadora** | **Pausar / Reanudar** la reproducción automática (muestra indicador `⏸ Pausado`). |
 | **Flecha Derecha (→)** | Avanzar a la **siguiente fotografía** o siguiente propiedad. |
 | **Flecha Izquierda (←)** | Retroceder a la **fotografía anterior** o propiedad anterior. |
@@ -23,7 +24,6 @@ La cartelera está optimizada para controlarse fácilmente mediante teclado o co
 
 Al presionar la tecla **B** se despliega el catálogo completo de propiedades:
 1. **Pestañas de filtrado rápido**:
-   - **Todas**: Muestra el catálogo total.
    - **Venta**: Filtra únicamente inmuebles en venta.
    - **Alquiler**: Filtra inmuebles en alquiler comercial o residencial.
 2. **Buscador en tiempo real**: Escribí cualquier palabra clave (calle, localidad, tipo de propiedad, precio) para filtrar al instante.
