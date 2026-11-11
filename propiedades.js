@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades activas de la cartelera
- * Catálogo completo de propiedades activas (Total: 38)
+ * Catálogo completo de propiedades activas (Total: 28)
  */
 const properties = [
     {
@@ -28,32 +28,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-2",
-        "activa": true,
-        "orden": 2,
-        "operacion": "EN ALQUILER",
-        "titulo": "Casa Quinta Ejército De Los Andes",
-        "ubicacion": "Ejército de los Andes, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_1.webp",
-            "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_2.webp",
-            "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_3.webp",
-            "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_4.webp",
-            "assets/alquiler/casas-quintas/Ejercito-de-los-andes/Ejercito de los Andes_5.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-3",
         "activa": true,
-        "orden": 3,
+        "orden": 2,
         "operacion": "EN ALQUILER",
         "titulo": "Departamento 2 Ambientes",
         "ubicacion": "Río de Janeiro 3450, Pontevedra",
@@ -74,32 +51,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-4",
-        "activa": true,
-        "orden": 4,
-        "operacion": "EN ALQUILER",
-        "titulo": "Departamento De Categoría Canning",
-        "ubicacion": "Canning, Buenos Aires",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/alquiler/departamentos/DEPTO-CANNING/1.webp",
-            "assets/alquiler/departamentos/DEPTO-CANNING/2.webp",
-            "assets/alquiler/departamentos/DEPTO-CANNING/3.webp",
-            "assets/alquiler/departamentos/DEPTO-CANNING/4.webp",
-            "assets/alquiler/departamentos/DEPTO-CANNING/5.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-5",
         "activa": true,
-        "orden": 5,
+        "orden": 3,
         "operacion": "EN ALQUILER",
         "titulo": "Galpón Y Predio Comercial",
         "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
@@ -122,7 +76,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": true,
-        "orden": 6,
+        "orden": 4,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -145,7 +99,7 @@ const properties = [
     {
         "id": "prop-7",
         "activa": true,
-        "orden": 7,
+        "orden": 5,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta California 5900",
         "ubicacion": "California 5900, 20 de Junio",
@@ -166,55 +120,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-8",
-        "activa": true,
-        "orden": 8,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Castex Y Del Carril",
-        "ubicacion": "Castex y Del Carril, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_Portada-1.webp",
-            "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_28(1).webp",
-            "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_4(1).webp",
-            "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_2.webp",
-            "assets/venta/casas-quinta/castex y del carril/Castex y del Carril_3.webp"
-        ],
-        "destacada": false
-    },
-    {
-        "id": "prop-9",
-        "activa": true,
-        "orden": 9,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Castro Al 600",
-        "ubicacion": "Castro al 600, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "1.512 m² lote / 89 m² cub.",
-        "ambientes": "3 Amb.",
-        "dormitorios": "2 Dorm.",
-        "caracteristicas": [
-            "Arboleda Añosa"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/Castro-646/PORTADA.webp",
-            "assets/venta/casas-quinta/Castro-646/1_diseno_sin_titulo.webp",
-            "assets/venta/casas-quinta/Castro-646/2_diseno_sin_titulo.webp",
-            "assets/venta/casas-quinta/Castro-646/3_diseno_sin_titulo.webp",
-            "assets/venta/casas-quinta/Castro-646/4_diseno_sin_titulo.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-10",
         "activa": true,
-        "orden": 10,
+        "orden": 6,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Ceretti 1300",
         "ubicacion": "Ceretti 1300, 20 de Junio",
@@ -235,78 +143,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-11",
-        "activa": true,
-        "orden": 11,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Con Pileta Y Quincho",
-        "ubicacion": "Cevallos, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Pileta y Quincho"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/1.webp",
-            "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/2.webp",
-            "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/3.webp",
-            "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/4.webp",
-            "assets/venta/casas-quinta/casa-quinta-con-pileta-y-quincho-cevallos/5.webp"
-        ],
-        "destacada": false
-    },
-    {
-        "id": "prop-12",
-        "activa": true,
-        "orden": 12,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Con Piscina",
-        "ubicacion": "20 de Junio, La Matanza",
-        "precio": "Consultar",
-        "superficie": "1.500 m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Piscina Climatizada"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/1.webp",
-            "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/2.webp",
-            "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/3.webp",
-            "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/4.webp",
-            "assets/venta/casas-quinta/CasaQuinta_Venta_20DeJunio_Piscina_1500m2/5.webp"
-        ],
-        "destacada": false
-    },
-    {
-        "id": "prop-13",
-        "activa": true,
-        "orden": 13,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Cosme",
-        "ubicacion": "Cosme, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_Portada.webp",
-            "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_2.webp",
-            "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_3.webp",
-            "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_4.webp",
-            "assets/venta/casas-quinta/Cosme--casa-quinta-en-alquiler/cosme---casa_5.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-14",
         "activa": true,
-        "orden": 14,
+        "orden": 7,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Cosquín 1120",
         "ubicacion": "Cosquín 1120, 20 de Junio",
@@ -346,7 +185,7 @@ const properties = [
     {
         "id": "prop-15",
         "activa": true,
-        "orden": 15,
+        "orden": 8,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Cosquín 1400",
         "ubicacion": "Cosquín 1400, 20 de Junio",
@@ -369,7 +208,7 @@ const properties = [
     {
         "id": "prop-16",
         "activa": true,
-        "orden": 16,
+        "orden": 9,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Gibraltar I",
         "ubicacion": "Gibraltar, Pontevedra",
@@ -392,7 +231,7 @@ const properties = [
     {
         "id": "prop-17",
         "activa": true,
-        "orden": 17,
+        "orden": 10,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Gibraltar Ii",
         "ubicacion": "Gibraltar, Pontevedra",
@@ -415,7 +254,7 @@ const properties = [
     {
         "id": "prop-18",
         "activa": true,
-        "orden": 18,
+        "orden": 11,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Girardot 1345",
         "ubicacion": "Girardot 1345, 20 de Junio",
@@ -438,7 +277,7 @@ const properties = [
     {
         "id": "prop-19",
         "activa": true,
-        "orden": 19,
+        "orden": 12,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Juan Pío Gana 4400",
         "ubicacion": "Juan Pío Gana 4400, 20 de Junio",
@@ -461,7 +300,7 @@ const properties = [
     {
         "id": "prop-20",
         "activa": true,
-        "orden": 20,
+        "orden": 13,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Leopardi 5800",
         "ubicacion": "Leopardi al 5800, 20 de Junio",
@@ -484,7 +323,7 @@ const properties = [
     {
         "id": "prop-21",
         "activa": true,
-        "orden": 21,
+        "orden": 14,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Manuel Castro 775",
         "ubicacion": "Manuel Castro 775, 20 de Junio",
@@ -507,7 +346,7 @@ const properties = [
     {
         "id": "prop-22",
         "activa": true,
-        "orden": 22,
+        "orden": 15,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Urien",
         "ubicacion": "Urien, 20 de Junio",
@@ -528,32 +367,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-23",
-        "activa": true,
-        "orden": 23,
-        "operacion": "EN VENTA",
-        "titulo": "Complejo Río De Janeiro",
-        "ubicacion": "Río de Janeiro, Pontevedra",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_PORTADA.jpg",
-            "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_2.jpg",
-            "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_3.jpg",
-            "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_4.jpg",
-            "assets/venta/casas-quinta/rio de janeiro Venta todo/wm_5.jpg"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-24",
         "activa": true,
-        "orden": 24,
+        "orden": 16,
         "operacion": "EN VENTA",
         "titulo": "Depto. Independiente La Rosalía",
         "ubicacion": "20 de Junio, La Matanza",
@@ -576,7 +392,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": true,
-        "orden": 25,
+        "orden": 17,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -599,7 +415,7 @@ const properties = [
     {
         "id": "prop-26",
         "activa": true,
-        "orden": 26,
+        "orden": 18,
         "operacion": "EN VENTA",
         "titulo": "Quinta El Maestro",
         "ubicacion": "20 de Junio, La Matanza",
@@ -622,7 +438,7 @@ const properties = [
     {
         "id": "prop-27",
         "activa": true,
-        "orden": 27,
+        "orden": 19,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Carlos Cassafousth 541",
         "ubicacion": "Carlos Cassafousth 541, 20 de Junio",
@@ -663,7 +479,7 @@ const properties = [
     {
         "id": "prop-28",
         "activa": true,
-        "orden": 28,
+        "orden": 20,
         "operacion": "EN VENTA",
         "titulo": "Casa En Venta Aguapey",
         "ubicacion": "Aguapey, 20 de Junio",
@@ -688,32 +504,9 @@ const properties = [
         "destacada": true
     },
     {
-        "id": "prop-29",
-        "activa": true,
-        "orden": 29,
-        "operacion": "EN VENTA",
-        "titulo": "Residencia La Rosalía",
-        "ubicacion": "Simona, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Consulte m²",
-        "ambientes": "Ambientes amplios",
-        "dormitorios": "Consulte dorm.",
-        "caracteristicas": [
-            "Espacio verde"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/la-rosalia-simona/2 (1).webp",
-            "assets/venta/casas-quinta/la-rosalia-simona/9 (1).webp",
-            "assets/venta/casas-quinta/la-rosalia-simona/1.webp",
-            "assets/venta/casas-quinta/la-rosalia-simona/13 (1).webp",
-            "assets/venta/casas-quinta/la-rosalia-simona/2.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-30",
         "activa": true,
-        "orden": 30,
+        "orden": 21,
         "operacion": "EN VENTA",
         "titulo": "Departamento Av. Rivadavia 14600",
         "ubicacion": "Av. Rivadavia 14600, Ramos Mejía",
@@ -736,7 +529,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": true,
-        "orden": 31,
+        "orden": 22,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
@@ -759,7 +552,7 @@ const properties = [
     {
         "id": "prop-32",
         "activa": true,
-        "orden": 32,
+        "orden": 23,
         "operacion": "EN VENTA",
         "titulo": "Terreno Alejo Castex",
         "ubicacion": "Alejo Castex, 20 de Junio",
@@ -779,7 +572,7 @@ const properties = [
     {
         "id": "prop-33",
         "activa": true,
-        "orden": 33,
+        "orden": 24,
         "operacion": "EN VENTA",
         "titulo": "Lote En Venta Camilo Torres Y M. Rico",
         "ubicacion": "Camilo Torres y Manuel Rico, 20 de Junio",
@@ -814,7 +607,7 @@ const properties = [
     {
         "id": "prop-34",
         "activa": true,
-        "orden": 34,
+        "orden": 25,
         "operacion": "EN VENTA",
         "titulo": "Terreno En Venta Cosme",
         "ubicacion": "Cosme, 20 de Junio",
@@ -837,7 +630,7 @@ const properties = [
     {
         "id": "prop-35",
         "activa": true,
-        "orden": 35,
+        "orden": 26,
         "operacion": "EN VENTA",
         "titulo": "Terreno Juan Casacuberta",
         "ubicacion": "Juan Casacuberta, 20 de Junio",
@@ -855,30 +648,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-36",
-        "activa": true,
-        "orden": 36,
-        "operacion": "EN VENTA",
-        "titulo": "Terreno M. A. Castro Y P. De Los Libres",
-        "ubicacion": "M. A. Castro y Paso de los Libres, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "Lote Amplio",
-        "ambientes": "--",
-        "dormitorios": "--",
-        "caracteristicas": [
-            "Excelente entorno"
-        ],
-        "imagenes": [
-            "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--PORTADA--.webp",
-            "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--1--.webp",
-            "assets/venta/terrenos/Manuel-Antonio-Castro-Paso-de-Los-Libres/Terreno-Manual-Antonio-Castro-y-1200-PasodeLoslibres--2--.webp"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-37",
         "activa": true,
-        "orden": 37,
+        "orden": 27,
         "operacion": "EN VENTA",
         "titulo": "Terreno Pablo Ceretti",
         "ubicacion": "Pablo Ceretti, 20 de Junio",
@@ -900,7 +672,7 @@ const properties = [
     {
         "id": "prop-38",
         "activa": true,
-        "orden": 38,
+        "orden": 28,
         "operacion": "EN VENTA",
         "titulo": "Terreno Río De Janeiro",
         "ubicacion": "Río de Janeiro, Pontevedra",

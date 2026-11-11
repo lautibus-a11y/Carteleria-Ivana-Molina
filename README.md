@@ -26,7 +26,7 @@ Al presionar la tecla **B** se despliega el catálogo completo de propiedades:
 1. **Pestañas de filtrado rápido**:
    - **Venta**: Filtra únicamente inmuebles en venta.
    - **Alquiler**: Filtra inmuebles en alquiler comercial o residencial.
-2. **Buscador en tiempo real**: Escribí cualquier palabra clave (calle, localidad, tipo de propiedad, precio) para filtrar al instante.
+2. **Buscador en tiempo real**: Escribí cualquier palabra clave (calle, localidad, tipo de propiedad o características) para filtrar al instante.
 3. **Selección inmediata**: Al hacer clic sobre cualquier propiedad, el menú se cierra y la cartelera salta directamente a proyectar dicho inmueble y sus fotografías en pantalla gigante.
 
 ---

@@ -278,15 +278,6 @@
             box-sizing: border-box !important;
         }
 
-        .prop-card-price {
-            font-weight: 700 !important;
-            color: #ffffff !important;
-            font-size: 16px !important;
-            letter-spacing: -0.01em !important;
-            white-space: nowrap !important;
-            flex-shrink: 0 !important;
-        }
-
         .prop-card-action {
             font-size: 12.5px !important;
             font-weight: 600 !important;
@@ -369,10 +360,6 @@
             color: #71717a;
             transition: color 0.3s ease;
         }
-        #prop-price {
-            color: #18181b;
-            transition: color 0.3s ease, opacity 0.5s ease;
-        }
 
         /* Modo Oscuro (Identidad visual exacta de Carteleria Ivana Color Negro) */
         body.theme-dark footer {
@@ -400,9 +387,6 @@
         }
         body.theme-dark .feature-highlight-icon {
             color: #a1a1aa !important;
-        }
-        body.theme-dark #prop-price {
-            color: #ffffff !important;
         }
     </style>
 </head>
@@ -444,8 +428,6 @@
                 Detalles
             </div>
         </div>
-        <!-- Elemento de precio oculto por solicitud -->
-        <span id="prop-price" class="hidden"></span>
     </footer>
 
     <!-- MENÚ DE ADMINISTRACIÓN OCULTO (TECLA B) -->
@@ -479,7 +461,7 @@
                 <!-- Input Buscador -->
                 <div class="relative w-full sm:w-96">
                     <svg class="w-5 h-5 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-                    <input id="search-input" type="text" placeholder="Buscar por título, ubicación, precio..." class="w-full bg-zinc-950 border border-zinc-700 focus:border-white focus:outline-none pl-10 pr-4 py-2 rounded-lg text-sm text-white placeholder-zinc-500 transition-colors">
+                    <input id="search-input" type="text" placeholder="Buscar por título, ubicación o características..." class="w-full bg-zinc-950 border border-zinc-700 focus:border-white focus:outline-none pl-10 pr-4 py-2 rounded-lg text-sm text-white placeholder-zinc-500 transition-colors">
                 </div>
             </div>
 
@@ -511,7 +493,6 @@
                 ambientes: "6 Amb.",
                 dormitorios: "4 Dorm.",
                 custom: "Piscina Climatizada",
-                price: "USD 850.000",
                 status: "EN VENTA",
                 images: [
                     "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80",
@@ -577,7 +558,6 @@
                 pileta: piletaText,
                 verde: verdeText,
                 custom: [piletaText, verdeText].filter(Boolean).join(' · '),
-                price: p.price || p.precio || '--',
                 status: operacion,
                 images: imgs,
                 activa: p.activa !== false,
@@ -625,7 +605,6 @@
         const elTitle = document.getElementById('prop-title');
         const elLocation = document.getElementById('prop-location');
         const elFeatures = document.getElementById('prop-features');
-        const elPrice = document.getElementById('prop-price');
         const elStatus = document.getElementById('status-badge');
         const elPauseBadge = document.getElementById('pause-badge');
 
@@ -714,7 +693,6 @@
             elTitle.style.opacity = 0;
             elLocation.style.opacity = 0;
             elFeatures.style.opacity = 0;
-            elPrice.style.opacity = 0;
             elStatus.style.opacity = 0;
 
             setTimeout(() => {
@@ -773,13 +751,11 @@
                 }
                 elFeatures.innerHTML = featuresHTML || '<span></span>';
                 
-                elPrice.textContent = prop.price || "--";
                 elStatus.textContent = prop.status || "EN VENTA";
 
                 elTitle.style.opacity = 1;
                 elLocation.style.opacity = 1;
                 elFeatures.style.opacity = 1;
-                elPrice.style.opacity = 1;
                 elStatus.style.opacity = 1;
             }, 300);
         }
@@ -1103,9 +1079,8 @@
                 if (q !== '') {
                     const matchTitle = (p.title || '').toLowerCase().includes(q);
                     const matchLoc = (p.location || '').toLowerCase().includes(q);
-                    const matchPrice = (p.price || '').toLowerCase().includes(q);
                     const matchCustom = (p.custom || '').toLowerCase().includes(q);
-                    return matchTitle || matchLoc || matchPrice || matchCustom;
+                    return matchTitle || matchLoc || matchCustom;
                 }
                 return true;
             });
@@ -1134,7 +1109,6 @@
                 const badgeClass = isAlq ? 'prop-badge-alquiler' : 'prop-badge-venta';
                 const safeTitle = (p.title || 'Propiedad').replace(/"/g, '&quot;');
                 const safeLocation = (p.location || 'Consultar ubicación').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-                const safePrice = (p.price || '--').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
                 // Pills de características reconocibles (máximo 3 para una fila perfecta sin saturar)
                 const pills = [];
