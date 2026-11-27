@@ -1034,10 +1034,10 @@ const properties = [
     {
         "id": "prop-45",
         "activa": true,
-        "operacion": "EN ALQUILER",
+        "operacion": "EN VENTA",
         "titulo": "Casa Quinta Ejército De Los Andes",
         "ubicacion": "Ejército de los Andes, 20 de Junio",
-        "precio": "$ 1.000.000 / mes",
+        "precio": "Consultar",
         "superficie": "3.109 m² lote / 100 m² cub.",
         "ambientes": "3 Amb. + Quincho",
         "dormitorios": "2 Dorm.",
