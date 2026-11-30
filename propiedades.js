@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 33, Dadas de baja: 4)
+ * Catálogo de propiedades (Activas: 34, Dadas de baja: 4)
  */
 const properties = [
     {
@@ -1114,27 +1114,60 @@ const properties = [
             "Hogar a Leña y Parrilla"
         ],
         "imagenes": [
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_13_PORTADA_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_01_1_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_02_2_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_03_3_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_04_4_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_05_5_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_06_6_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_07_7_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_08_8_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_09_9_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_10_10_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_11_11_1920x1080_16x9.jpg",
-            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_12_12_1920x1080_16x9.jpg"
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_13_PORTADA.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_01_1.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_02_2.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_03_3.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_04_4.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_05_5.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_06_6.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_07_7.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_08_8.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_09_9.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_10_10.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_11_11.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 2/limpia_12_12.jpg"
         ],
         "destacada": false,
         "orden": 33
     },
     {
+        "id": "prop-48",
+        "activa": true,
+        "operacion": "EN ALQUILER",
+        "titulo": "Gorostiaga 2",
+        "ubicacion": "Av. José B. Gorostiaga, 20 de Junio",
+        "precio": "$ 1.300.000 / mes",
+        "superficie": "5.000 m² terreno",
+        "ambientes": "4 Amb.",
+        "dormitorios": "3 Dorm.",
+        "caracteristicas": [
+            "Pileta Tanque Australiano",
+            "Arboleda Añosa",
+            "Hogar a Leña y Parrilla"
+        ],
+        "imagenes": [
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_13_PORTADA_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_01_1_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_02_2_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_03_3_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_04_4_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_05_5_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_06_6_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_07_7_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_08_8_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_09_9_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_10_10_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_11_11_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_12_12_16x9_4K.jpg"
+        ],
+        "destacada": false,
+        "orden": 34
+    },
+    {
         "id": "prop-1",
         "activa": false,
-        "orden": 34,
+        "orden": 35,
         "operacion": "EN ALQUILER",
         "titulo": "Cabaña Con Gran Parque Y Pileta",
         "ubicacion": "Castañeda 235, 20 de Junio",
@@ -1190,7 +1223,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": false,
-        "orden": 35,
+        "orden": 36,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1213,7 +1246,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": false,
-        "orden": 36,
+        "orden": 37,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1236,7 +1269,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": false,
-        "orden": 37,
+        "orden": 38,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
