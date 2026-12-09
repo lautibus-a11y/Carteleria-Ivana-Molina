@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 35, Dadas de baja: 4)
+ * Catálogo de propiedades (Activas: 34, Dadas de baja: 5)
  */
 const properties = [
     {
@@ -31,41 +31,9 @@ const properties = [
         "destacada": false
     },
     {
-        "id": "prop-5",
-        "activa": true,
-        "orden": 2,
-        "operacion": "EN ALQUILER",
-        "titulo": "Galpón Y Predio Comercial",
-        "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
-        "precio": "Consultar",
-        "superficie": "242 m² cub. / 507 m² semicub.",
-        "ambientes": "Depósito + Oficinas",
-        "dormitorios": "--",
-        "caracteristicas": [
-            "Trifásica y Portón de Acceso"
-        ],
-        "imagenes": [
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_09_WhatsApp_Image_2026-10-16_at_11_18_56__1_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_01_WhatsApp_Image_2026-05-11_at_16_51_34__1_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_02_WhatsApp_Image_2026-05-11_at_16_51_34__2_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_03_WhatsApp_Image_2026-05-11_at_16_51_34.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_04_WhatsApp_Image_2026-05-11_at_16_51_35.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_05_WhatsApp_Image_2026-10-16_at_11_18_55__1_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_06_WhatsApp_Image_2026-10-16_at_11_18_55__2_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_07_WhatsApp_Image_2026-10-16_at_11_18_55__3_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_08_WhatsApp_Image_2026-10-16_at_11_18_55.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_10_WhatsApp_Image_2026-10-16_at_11_18_56__2_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_11_WhatsApp_Image_2026-10-16_at_11_18_56.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_12_WhatsApp_Image_2026-10-16_at_11_18_57__1_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_13_WhatsApp_Image_2026-10-16_at_11_18_57__2_.jpg",
-            "assets/alquiler/locales/Galpon-Pontevedra/limpia_14_WhatsApp_Image_2026-10-16_at_11_18_57.jpg"
-        ],
-        "destacada": false
-    },
-    {
         "id": "prop-7",
         "activa": true,
-        "orden": 3,
+        "orden": 2,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta California 5900",
         "ubicacion": "California 5900, 20 de Junio",
@@ -98,7 +66,7 @@ const properties = [
     {
         "id": "prop-10",
         "activa": true,
-        "orden": 4,
+        "orden": 3,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Ceretti 1300",
         "ubicacion": "Ceretti 1300, 20 de Junio",
@@ -151,7 +119,7 @@ const properties = [
     {
         "id": "prop-14",
         "activa": true,
-        "orden": 5,
+        "orden": 4,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Cosquín 1120",
         "ubicacion": "Cosquín 1120, 20 de Junio",
@@ -191,7 +159,7 @@ const properties = [
     {
         "id": "prop-15",
         "activa": true,
-        "orden": 6,
+        "orden": 5,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Cosquín 1400",
         "ubicacion": "Cosquín 1400, 20 de Junio",
@@ -216,7 +184,7 @@ const properties = [
     {
         "id": "prop-16",
         "activa": true,
-        "orden": 7,
+        "orden": 6,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Gibraltar I",
         "ubicacion": "Gibraltar, Pontevedra",
@@ -246,7 +214,7 @@ const properties = [
     {
         "id": "prop-17",
         "activa": true,
-        "orden": 8,
+        "orden": 7,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Gibraltar Ii",
         "ubicacion": "Gibraltar, Pontevedra",
@@ -269,7 +237,7 @@ const properties = [
     {
         "id": "prop-18",
         "activa": true,
-        "orden": 9,
+        "orden": 8,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Girardot 1345",
         "ubicacion": "Girardot 1345, 20 de Junio",
@@ -300,7 +268,7 @@ const properties = [
     {
         "id": "prop-19",
         "activa": true,
-        "orden": 10,
+        "orden": 9,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Juan Pío Gana 4400",
         "ubicacion": "Juan Pío Gana 4400, 20 de Junio",
@@ -330,7 +298,7 @@ const properties = [
     {
         "id": "prop-20",
         "activa": true,
-        "orden": 11,
+        "orden": 10,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Leopardi 5800",
         "ubicacion": "Leopardi al 5800, 20 de Junio",
@@ -369,7 +337,7 @@ const properties = [
     {
         "id": "prop-21",
         "activa": true,
-        "orden": 12,
+        "orden": 11,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Manuel Castro 775",
         "ubicacion": "Manuel Castro 775, 20 de Junio",
@@ -409,7 +377,7 @@ const properties = [
     {
         "id": "prop-22",
         "activa": true,
-        "orden": 13,
+        "orden": 12,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Urien",
         "ubicacion": "Urien, 20 de Junio",
@@ -442,7 +410,7 @@ const properties = [
     {
         "id": "prop-24",
         "activa": true,
-        "orden": 14,
+        "orden": 13,
         "operacion": "EN VENTA",
         "titulo": "Depto. Independiente La Rosalía",
         "ubicacion": "20 de Junio, La Matanza",
@@ -484,7 +452,7 @@ const properties = [
     {
         "id": "prop-26",
         "activa": true,
-        "orden": 15,
+        "orden": 14,
         "operacion": "EN VENTA",
         "titulo": "Quinta El Maestro",
         "ubicacion": "20 de Junio, La Matanza",
@@ -524,7 +492,7 @@ const properties = [
     {
         "id": "prop-27",
         "activa": true,
-        "orden": 16,
+        "orden": 15,
         "operacion": "EN VENTA",
         "titulo": "Casa Quinta Carlos Cassafousth 541",
         "ubicacion": "Carlos Cassafousth 541, 20 de Junio",
@@ -565,7 +533,7 @@ const properties = [
     {
         "id": "prop-28",
         "activa": true,
-        "orden": 17,
+        "orden": 16,
         "operacion": "EN VENTA",
         "titulo": "Casa En Venta Aguapey",
         "ubicacion": "Aguapey, 20 de Junio",
@@ -592,7 +560,7 @@ const properties = [
     {
         "id": "prop-30",
         "activa": true,
-        "orden": 18,
+        "orden": 17,
         "operacion": "EN VENTA",
         "titulo": "Departamento Av. Rivadavia 14600",
         "ubicacion": "Av. Rivadavia 14600, Ramos Mejía",
@@ -627,7 +595,7 @@ const properties = [
     {
         "id": "prop-32",
         "activa": true,
-        "orden": 19,
+        "orden": 18,
         "operacion": "EN VENTA",
         "titulo": "Terreno Alejo Castex",
         "ubicacion": "Alejo Castex, 20 de Junio",
@@ -647,7 +615,7 @@ const properties = [
     {
         "id": "prop-33",
         "activa": true,
-        "orden": 20,
+        "orden": 19,
         "operacion": "EN VENTA",
         "titulo": "Lote En Venta Camilo Torres Y M. Rico",
         "ubicacion": "Camilo Torres y Manuel Rico, 20 de Junio",
@@ -682,7 +650,7 @@ const properties = [
     {
         "id": "prop-34",
         "activa": true,
-        "orden": 21,
+        "orden": 20,
         "operacion": "EN VENTA",
         "titulo": "Terreno En Venta Cosme",
         "ubicacion": "Cosme, 20 de Junio",
@@ -705,7 +673,7 @@ const properties = [
     {
         "id": "prop-35",
         "activa": true,
-        "orden": 22,
+        "orden": 21,
         "operacion": "EN VENTA",
         "titulo": "Terreno Juan Casacuberta",
         "ubicacion": "Juan Casacuberta, 20 de Junio",
@@ -725,7 +693,7 @@ const properties = [
     {
         "id": "prop-37",
         "activa": true,
-        "orden": 23,
+        "orden": 22,
         "operacion": "EN VENTA",
         "titulo": "Terreno Pablo Ceretti",
         "ubicacion": "Pablo Ceretti, 20 de Junio",
@@ -747,7 +715,7 @@ const properties = [
     {
         "id": "prop-38",
         "activa": true,
-        "orden": 24,
+        "orden": 23,
         "operacion": "EN VENTA",
         "titulo": "Terreno Río De Janeiro",
         "ubicacion": "Río de Janeiro, Pontevedra",
@@ -786,7 +754,7 @@ const properties = [
             "assets/venta/terrenos/Caniuelas/limpia_Caniuelas03_3.jpg"
         ],
         "destacada": false,
-        "orden": 25
+        "orden": 24
     },
     {
         "id": "prop-40",
@@ -844,7 +812,7 @@ const properties = [
             "assets/venta/casas-quinta/33_orientales_2165_-_Venta/limpia_38_37.webp"
         ],
         "destacada": false,
-        "orden": 26
+        "orden": 25
     },
     {
         "id": "prop-41",
@@ -892,7 +860,7 @@ const properties = [
             "assets/venta/casas-quinta/del_por_venir/limpia_27_27.jpg"
         ],
         "destacada": false,
-        "orden": 27
+        "orden": 26
     },
     {
         "id": "prop-42",
@@ -943,7 +911,7 @@ const properties = [
             "assets/alquiler/casas-quintas/M_PAZ_alquiler/limpia_31_31.webp"
         ],
         "destacada": false,
-        "orden": 28
+        "orden": 27
     },
     {
         "id": "prop-43",
@@ -988,7 +956,7 @@ const properties = [
             "assets/venta/casas-quinta/Sanabria_3784_gcatan/limpia_24_24.jpg"
         ],
         "destacada": false,
-        "orden": 29
+        "orden": 28
     },
     {
         "id": "prop-44",
@@ -1029,7 +997,7 @@ const properties = [
             "assets/venta/casas-quinta/Gelly, 20 de junio/limpia_LPAEZ21_WhatsApp_Image_2025-06-09_at_19_51_26.jpg"
         ],
         "destacada": false,
-        "orden": 30
+        "orden": 29
     },
     {
         "id": "prop-45",
@@ -1062,7 +1030,7 @@ const properties = [
             "assets/venta/casas-quinta/Ejercito de los andes/limpia_13_Ejercito_de_los_Andes_13.jpg"
         ],
         "destacada": false,
-        "orden": 31
+        "orden": 30
     },
     {
         "id": "prop-46",
@@ -1096,7 +1064,7 @@ const properties = [
             "assets/venta/terrenos/Urien_terreno/limpia_15_WhatsApp_Image_2026-11-02_at_11_33_16_PM.jpg"
         ],
         "destacada": false,
-        "orden": 32
+        "orden": 31
     },
     {
         "id": "prop-48",
@@ -1129,7 +1097,7 @@ const properties = [
             "assets/alquiler/casas-quintas/Gorostiaga 4k/limpia_12_12_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 33
+        "orden": 32
     },
     {
         "id": "prop-49",
@@ -1156,7 +1124,7 @@ const properties = [
             "assets/alquiler/departamentos/Canning Departamento/wm_limpia_07_7_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 34
+        "orden": 33
     },
     {
         "id": "prop-50",
@@ -1185,7 +1153,39 @@ const properties = [
             "assets/alquiler/locales/Otero cartelera/limpia_10_10_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 35
+        "orden": 34
+    },
+    {
+        "id": "prop-5",
+        "activa": false,
+        "orden": 35,
+        "operacion": "EN ALQUILER",
+        "titulo": "Galpón Y Predio Comercial",
+        "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
+        "precio": "Consultar",
+        "superficie": "242 m² cub. / 507 m² semicub.",
+        "ambientes": "Depósito + Oficinas",
+        "dormitorios": "--",
+        "caracteristicas": [
+            "Trifásica y Portón de Acceso"
+        ],
+        "imagenes": [
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_09_WhatsApp_Image_2026-10-16_at_11_18_56__1_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_01_WhatsApp_Image_2026-05-11_at_16_51_34__1_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_02_WhatsApp_Image_2026-05-11_at_16_51_34__2_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_03_WhatsApp_Image_2026-05-11_at_16_51_34.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_04_WhatsApp_Image_2026-05-11_at_16_51_35.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_05_WhatsApp_Image_2026-10-16_at_11_18_55__1_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_06_WhatsApp_Image_2026-10-16_at_11_18_55__2_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_07_WhatsApp_Image_2026-10-16_at_11_18_55__3_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_08_WhatsApp_Image_2026-10-16_at_11_18_55.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_10_WhatsApp_Image_2026-10-16_at_11_18_56__2_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_11_WhatsApp_Image_2026-10-16_at_11_18_56.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_12_WhatsApp_Image_2026-10-16_at_11_18_57__1_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_13_WhatsApp_Image_2026-10-16_at_11_18_57__2_.jpg",
+            "assets/alquiler/locales/Galpon-Pontevedra/limpia_14_WhatsApp_Image_2026-10-16_at_11_18_57.jpg"
+        ],
+        "destacada": false
     },
     {
         "id": "prop-1",
