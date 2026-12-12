@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 34, Dadas de baja: 5)
+ * Catálogo de propiedades (Activas: 35, Dadas de baja: 5)
  */
 const properties = [
     {
@@ -1156,9 +1156,42 @@ const properties = [
         "orden": 34
     },
     {
+        "id": "prop-51",
+        "activa": true,
+        "operacion": "EN ALQUILER",
+        "titulo": "Local Comercial De Los Franceses 4391",
+        "ubicacion": "De los Franceses 4391, Pontevedra",
+        "precio": "Consultar",
+        "superficie": "32 m² (4 × 8 m)",
+        "ambientes": "Planta Libre · A Estrenar",
+        "dormitorios": "",
+        "caracteristicas": [
+            "A Estrenar",
+            "Salón Planta Libre",
+            "1 Baño Completo"
+        ],
+        "imagenes": [
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_04_WhatsApp_Image_2026-12-11_at_18_12_20__1__16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_01_WhatsApp_Image_2026-12-11_at_18_12_18_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_02_WhatsApp_Image_2026-12-11_at_18_12_19__1__16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_03_WhatsApp_Image_2026-12-11_at_18_12_19_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_05_WhatsApp_Image_2026-12-11_at_18_12_20_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_06_WhatsApp_Image_2026-12-11_at_18_12_21_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_07_WhatsApp_Image_2026-12-11_at_18_12_22_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_08_WhatsApp_Image_2026-12-11_at_18_12_23_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_09_WhatsApp_Image_2026-12-11_at_18_12_24__1__16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_10_WhatsApp_Image_2026-12-11_at_18_12_24_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_11_WhatsApp_Image_2026-12-11_at_18_12_26__1__16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_12_WhatsApp_Image_2026-12-11_at_18_12_26_16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_13_WhatsApp_Image_2026-12-11_at_18_12_27_16x9_4K.jpg"
+        ],
+        "destacada": false,
+        "orden": 35
+    },
+    {
         "id": "prop-5",
         "activa": false,
-        "orden": 35,
+        "orden": 36,
         "operacion": "EN ALQUILER",
         "titulo": "Galpón Y Predio Comercial",
         "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
@@ -1190,7 +1223,7 @@ const properties = [
     {
         "id": "prop-1",
         "activa": false,
-        "orden": 36,
+        "orden": 37,
         "operacion": "EN ALQUILER",
         "titulo": "Cabaña Con Gran Parque Y Pileta",
         "ubicacion": "Castañeda 235, 20 de Junio",
@@ -1246,7 +1279,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": false,
-        "orden": 37,
+        "orden": 38,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1269,7 +1302,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": false,
-        "orden": 38,
+        "orden": 39,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1292,7 +1325,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": false,
-        "orden": 39,
+        "orden": 40,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
