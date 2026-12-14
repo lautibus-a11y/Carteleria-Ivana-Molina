@@ -1172,11 +1172,11 @@ const properties = [
         ],
         "imagenes": [
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_04_WhatsApp_Image_2026-12-11_at_18_12_20__1__16x9_4K.jpg",
+            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_01_numero6.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_01_WhatsApp_Image_2026-12-11_at_18_12_18_16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_02_WhatsApp_Image_2026-12-11_at_18_12_19__1__16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_03_WhatsApp_Image_2026-12-11_at_18_12_19_16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_05_WhatsApp_Image_2026-12-11_at_18_12_20_16x9_4K.jpg",
-            "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_06_WhatsApp_Image_2026-12-11_at_18_12_21_16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_07_WhatsApp_Image_2026-12-11_at_18_12_22_16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_08_WhatsApp_Image_2026-12-11_at_18_12_23_16x9_4K.jpg",
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_09_WhatsApp_Image_2026-12-11_at_18_12_24__1__16x9_4K.jpg",
