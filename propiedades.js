@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 35, Dadas de baja: 5)
+ * Catálogo de propiedades (Activas: 36, Dadas de baja: 5)
  */
 const properties = [
     {
@@ -1189,9 +1189,64 @@ const properties = [
         "orden": 35
     },
     {
+        "id": "prop-52",
+        "activa": true,
+        "operacion": "EN VENTA",
+        "titulo": "Casa En Esquina De Los Españoles Y Tacuarí",
+        "ubicacion": "De los Españoles y Tacuarí, Pontevedra Centro",
+        "precio": "USD 110.000",
+        "superficie": "245 m² lote / 145 m² cub.",
+        "ambientes": "4 Amb.",
+        "dormitorios": "2 Dorm.",
+        "caracteristicas": [
+            "3 Baños + Antebaño",
+            "Patio con Parrilla",
+            "Cochera Doble Cubierta"
+        ],
+        "imagenes": [
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_01_1_1_PORTADA.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_02_1.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_03_2.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_04_3.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_05_4.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_06_6.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_07_7.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_08_8.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_09_9.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_10_10.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_11_11.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_12_12.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_13_13.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_14_14.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_15_15.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_16_16.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_17_17.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_18_18.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_19_19.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_20_20.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_21_21.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_22_22.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_23_23.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_24_24.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_25_25.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_26_26.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_27_27.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_28_28.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_29_29.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_30_30.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_31_31.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_32_32.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_33_33.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_34_34.jpg",
+            "assets/venta/casas-quinta/De_los_espanioles/limpia_35_35.jpg"
+        ],
+        "destacada": false,
+        "orden": 36
+    },
+    {
         "id": "prop-5",
         "activa": false,
-        "orden": 36,
+        "orden": 37,
         "operacion": "EN ALQUILER",
         "titulo": "Galpón Y Predio Comercial",
         "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
@@ -1223,7 +1278,7 @@ const properties = [
     {
         "id": "prop-1",
         "activa": false,
-        "orden": 37,
+        "orden": 38,
         "operacion": "EN ALQUILER",
         "titulo": "Cabaña Con Gran Parque Y Pileta",
         "ubicacion": "Castañeda 235, 20 de Junio",
@@ -1279,7 +1334,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": false,
-        "orden": 38,
+        "orden": 39,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1302,7 +1357,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": false,
-        "orden": 39,
+        "orden": 40,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1325,7 +1380,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": false,
-        "orden": 40,
+        "orden": 41,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
