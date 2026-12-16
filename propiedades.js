@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 37, Dadas de baja: 5)
+ * Catálogo de propiedades (Activas: 38, Dadas de baja: 5)
  */
 const properties = [
     {
@@ -1282,9 +1282,38 @@ const properties = [
         "orden": 37
     },
     {
+        "id": "prop-54",
+        "activa": true,
+        "operacion": "EN VENTA",
+        "titulo": "Terreno En Venta De Valparaíso",
+        "ubicacion": "De Valparaíso, Pontevedra",
+        "precio": "USD 20.000",
+        "superficie": "330 m² (11,03 × 31 m)",
+        "ambientes": "",
+        "dormitorios": "",
+        "caracteristicas": [
+            "Lote Regular",
+            "Fácil Acceso",
+            "Vivienda o Inversión"
+        ],
+        "imagenes": [
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_01_1_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_02_2_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_03_3_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_04_4_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_05_5_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_06_6_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_07_7_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_08_8_16x9_4K.jpg",
+            "assets/venta/terrenos/DelValparaisoCartelera/limpia_09_9_16x9_4K.jpg"
+        ],
+        "destacada": false,
+        "orden": 38
+    },
+    {
         "id": "prop-5",
         "activa": false,
-        "orden": 38,
+        "orden": 39,
         "operacion": "EN ALQUILER",
         "titulo": "Galpón Y Predio Comercial",
         "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
@@ -1316,7 +1345,7 @@ const properties = [
     {
         "id": "prop-1",
         "activa": false,
-        "orden": 39,
+        "orden": 40,
         "operacion": "EN ALQUILER",
         "titulo": "Cabaña Con Gran Parque Y Pileta",
         "ubicacion": "Castañeda 235, 20 de Junio",
@@ -1372,7 +1401,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": false,
-        "orden": 40,
+        "orden": 41,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1395,7 +1424,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": false,
-        "orden": 41,
+        "orden": 42,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1418,7 +1447,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": false,
-        "orden": 42,
+        "orden": 43,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
