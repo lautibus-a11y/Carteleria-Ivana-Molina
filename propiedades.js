@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 38, Dadas de baja: 5)
+ * Catálogo de propiedades (Activas: 39, Dadas de baja: 5)
  */
 const properties = [
     {
@@ -1311,9 +1311,65 @@ const properties = [
         "orden": 38
     },
     {
+        "id": "prop-55",
+        "activa": true,
+        "operacion": "EN VENTA",
+        "titulo": "Casa Quinta Cevallos 1374",
+        "ubicacion": "Cevallos 1374, 20 de Junio",
+        "precio": "USD 75.000",
+        "superficie": "395 m² lote / 80 m² cub.",
+        "ambientes": "4 Amb.",
+        "dormitorios": "3 Dorm.",
+        "caracteristicas": [
+            "Pileta 6×3 m",
+            "Quincho Cerrado y Parrilla",
+            "Cochera Cubierta"
+        ],
+        "imagenes": [
+            "assets/venta/casas-quinta/Cevallos/limpia_36_PORTADA.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_01_1.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_02_2.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_03_3.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_04_4.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_05_5.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_06_6.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_07_7.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_08_8.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_09_9.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_10_10.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_11_11.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_12_12.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_13_13.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_14_14.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_15_15.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_16_16.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_17_17.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_18_18.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_19_19.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_20_20.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_21_21.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_22_22.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_23_23.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_24_24.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_25_25.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_26_26.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_27_27.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_28_28.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_29_29.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_30_30.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_31_31.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_32_32.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_33_33.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_34_34.jpg",
+            "assets/venta/casas-quinta/Cevallos/limpia_35_35.jpg"
+        ],
+        "destacada": false,
+        "orden": 39
+    },
+    {
         "id": "prop-5",
         "activa": false,
-        "orden": 39,
+        "orden": 40,
         "operacion": "EN ALQUILER",
         "titulo": "Galpón Y Predio Comercial",
         "ubicacion": "Balladares 4388 esq. Valparaíso, Pontevedra",
@@ -1345,7 +1401,7 @@ const properties = [
     {
         "id": "prop-1",
         "activa": false,
-        "orden": 40,
+        "orden": 41,
         "operacion": "EN ALQUILER",
         "titulo": "Cabaña Con Gran Parque Y Pileta",
         "ubicacion": "Castañeda 235, 20 de Junio",
@@ -1401,7 +1457,7 @@ const properties = [
     {
         "id": "prop-6",
         "activa": false,
-        "orden": 41,
+        "orden": 42,
         "operacion": "EN VENTA",
         "titulo": "Casa En Carlos Tejedor",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1424,7 +1480,7 @@ const properties = [
     {
         "id": "prop-25",
         "activa": false,
-        "orden": 42,
+        "orden": 43,
         "operacion": "EN VENTA",
         "titulo": "Propiedad De 6 Ambientes",
         "ubicacion": "Caseros, Tres de Febrero",
@@ -1447,7 +1503,7 @@ const properties = [
     {
         "id": "prop-31",
         "activa": false,
-        "orden": 43,
+        "orden": 44,
         "operacion": "EN VENTA",
         "titulo": "Lote De Terreno Cassafousth",
         "ubicacion": "Carlos Cassafousth, 20 de Junio",
