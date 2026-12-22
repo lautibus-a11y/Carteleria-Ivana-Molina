@@ -912,7 +912,8 @@ const properties = [
             "assets/alquiler/casas-quintas/M_PAZ_alquiler/limpia_31_31.webp"
         ],
         "destacada": false,
-        "orden": 27
+        "orden": 27,
+        "reservada": true
     },
     {
         "id": "prop-43",
