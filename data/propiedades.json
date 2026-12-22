@@ -374,7 +374,8 @@
         "assets/venta/casas-quinta/Manuel Castro - 775/wm_limpia_18_WhatsApp_Image_2026-10-26_at_18_09_10__1_.jpg",
         "assets/venta/casas-quinta/Manuel Castro - 775/wm_limpia_19_WhatsApp_Image_2026-10-26_at_18_09_10.jpg"
       ],
-      "destacada": false
+      "destacada": false,
+      "reservada": true
     },
     {
       "id": "prop-22",

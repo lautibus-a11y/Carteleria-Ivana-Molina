@@ -164,6 +164,11 @@
             color: #5eead4 !important;
             border: 1px solid rgba(20, 184, 166, 0.7) !important;
         }
+        .prop-badge-reservado {
+            background: rgba(234, 88, 12, 0.95) !important;
+            color: #ffffff !important;
+            border: 1px solid rgba(253, 186, 116, 0.9) !important;
+        }
 
         .prop-photos-count {
             position: absolute !important;
@@ -403,6 +408,10 @@
                 <svg class="w-4 h-4 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z"/></svg>
                 <span>Pausado</span>
             </div>
+            <!-- Cartelito de Reservado -->
+            <div id="reserved-badge" class="hidden border border-orange-300/90 px-5 py-2 text-base font-semibold tracking-widest uppercase text-white rounded bg-orange-600/90 backdrop-blur-sm shadow-lg transition-opacity duration-500">
+                Reservado
+            </div>
             <div id="status-badge" class="border border-white/70 px-5 py-2 text-base tracking-widest uppercase text-white rounded bg-black/30 backdrop-blur-sm shadow-md">
                 En Venta
             </div>
@@ -561,7 +570,8 @@
                 status: operacion,
                 images: imgs,
                 activa: p.activa !== false,
-                destacada: isDest
+                destacada: isDest,
+                reservada: p.reservada === true
             };
         }
 
@@ -606,6 +616,7 @@
         const elLocation = document.getElementById('prop-location');
         const elFeatures = document.getElementById('prop-features');
         const elStatus = document.getElementById('status-badge');
+        const elReservedBadge = document.getElementById('reserved-badge');
         const elPauseBadge = document.getElementById('pause-badge');
 
         // Caché de imágenes para evitar parpadeos y cargas lentas durante la presentación
@@ -694,6 +705,7 @@
             elLocation.style.opacity = 0;
             elFeatures.style.opacity = 0;
             elStatus.style.opacity = 0;
+            if (elReservedBadge) elReservedBadge.style.opacity = 0;
 
             setTimeout(() => {
                 elTitle.textContent = prop.title || "";
@@ -752,6 +764,15 @@
                 elFeatures.innerHTML = featuresHTML || '<span></span>';
                 
                 elStatus.textContent = prop.status || "EN VENTA";
+                if (elReservedBadge) {
+                    if (prop.reservada) {
+                        elReservedBadge.classList.remove('hidden');
+                        elReservedBadge.style.opacity = 1;
+                    } else {
+                        elReservedBadge.classList.add('hidden');
+                        elReservedBadge.style.opacity = 0;
+                    }
+                }
 
                 elTitle.style.opacity = 1;
                 elLocation.style.opacity = 1;
@@ -1106,7 +1127,8 @@
                 } catch(e) {}
 
                 const isAlq = p.status.includes('ALQUILER');
-                const badgeClass = isAlq ? 'prop-badge-alquiler' : 'prop-badge-venta';
+                const badgeClass = p.reservada ? 'prop-badge-reservado' : (isAlq ? 'prop-badge-alquiler' : 'prop-badge-venta');
+                const badgeText = p.reservada ? 'RESERVADO' : p.status;
                 const safeTitle = (p.title || 'Propiedad').replace(/"/g, '&quot;');
                 const safeLocation = (p.location || 'Consultar ubicación').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -1125,7 +1147,7 @@
                         <div class="prop-card-media">
                             <img src="${coverImg}" alt="${safeTitle}" loading="lazy" onerror="this.onerror=null; this.src='assets/logo.png'; this.style.objectFit='contain'; this.style.padding='24px';">
                             <span class="prop-badge ${badgeClass}">
-                                ${p.status}
+                                ${badgeText}
                             </span>
                             ${p.destacada ? `<span class="prop-destacada-badge">⭐ Destacada</span>` : ''}
                             ${p.images && p.images.length > 0 ? `<span class="prop-photos-count">📷 ${p.images.length} fotos</span>` : ''}
