@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 39, Dadas de baja: 5)
+ * Catálogo de propiedades (Activas: 38, Dadas de baja: 6)
  */
 const properties = [
     {
@@ -1001,39 +1001,6 @@ const properties = [
         "orden": 29
     },
     {
-        "id": "prop-45",
-        "activa": true,
-        "operacion": "EN VENTA",
-        "titulo": "Casa Quinta Ejército De Los Andes",
-        "ubicacion": "Ejército de los Andes, 20 de Junio",
-        "precio": "Consultar",
-        "superficie": "3.109 m² lote / 100 m² cub.",
-        "ambientes": "3 Amb. + Quincho",
-        "dormitorios": "2 Dorm.",
-        "caracteristicas": [
-            "Pileta",
-            "Arboleda añosa",
-            "Quincho con baño"
-        ],
-        "imagenes": [
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_01_Ejercito_de_los_Andes_1.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_02_Ejercito_de_los_Andes_2.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_03_Ejercito_de_los_Andes_3.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_04_Ejercito_de_los_Andes_4.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_05_Ejercito_de_los_Andes_5.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_06_Ejercito_de_los_Andes_6.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_07_Ejercito_de_los_Andes_7.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_08_Ejercito_de_los_Andes_8.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_09_Ejercito_de_los_Andes_9.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_10_Ejercito_de_los_Andes_10.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_11_Ejercito_de_los_Andes_11.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_12_Ejercito_de_los_Andes_12.jpg",
-            "assets/venta/casas-quinta/Ejercito de los andes/limpia_13_Ejercito_de_los_Andes_13.jpg"
-        ],
-        "destacada": false,
-        "orden": 30
-    },
-    {
         "id": "prop-46",
         "activa": true,
         "operacion": "EN VENTA",
@@ -1065,7 +1032,7 @@ const properties = [
             "assets/venta/terrenos/Urien_terreno/limpia_15_WhatsApp_Image_2026-11-02_at_11_33_16_PM.jpg"
         ],
         "destacada": false,
-        "orden": 31
+        "orden": 30
     },
     {
         "id": "prop-48",
@@ -1111,7 +1078,7 @@ const properties = [
             "assets/alquiler/casas-quintas/Gorostiaga_Nuevas_fotos/limpia_25_22.jpg"
         ],
         "destacada": false,
-        "orden": 32
+        "orden": 31
     },
     {
         "id": "prop-49",
@@ -1138,7 +1105,7 @@ const properties = [
             "assets/alquiler/departamentos/Canning Departamento/wm_limpia_07_7_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 33
+        "orden": 32
     },
     {
         "id": "prop-50",
@@ -1167,7 +1134,7 @@ const properties = [
             "assets/alquiler/locales/Otero cartelera/limpia_10_10_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 34
+        "orden": 33
     },
     {
         "id": "prop-51",
@@ -1200,7 +1167,7 @@ const properties = [
             "assets/alquiler/locales/DeLosFranceses.Cartelera/limpia_13_WhatsApp_Image_2026-12-11_at_18_12_27_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 35
+        "orden": 34
     },
     {
         "id": "prop-52",
@@ -1255,7 +1222,7 @@ const properties = [
             "assets/venta/casas-quinta/De_los_espanioles/limpia_35_35.jpg"
         ],
         "destacada": false,
-        "orden": 36
+        "orden": 35
     },
     {
         "id": "prop-53",
@@ -1293,7 +1260,7 @@ const properties = [
             "assets/alquiler/casas-quintas/DelaAMistad/limpia_18_18_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 37
+        "orden": 36
     },
     {
         "id": "prop-54",
@@ -1322,7 +1289,7 @@ const properties = [
             "assets/venta/terrenos/DelValparaisoCartelera/limpia_09_9_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 38
+        "orden": 37
     },
     {
         "id": "prop-55",
@@ -1376,6 +1343,39 @@ const properties = [
             "assets/venta/casas-quinta/Cevallos/limpia_33_33.jpg",
             "assets/venta/casas-quinta/Cevallos/limpia_34_34.jpg",
             "assets/venta/casas-quinta/Cevallos/limpia_35_35.jpg"
+        ],
+        "destacada": false,
+        "orden": 38
+    },
+    {
+        "id": "prop-45",
+        "activa": false,
+        "operacion": "EN VENTA",
+        "titulo": "Casa Quinta Ejército De Los Andes",
+        "ubicacion": "Ejército de los Andes, 20 de Junio",
+        "precio": "Consultar",
+        "superficie": "3.109 m² lote / 100 m² cub.",
+        "ambientes": "3 Amb. + Quincho",
+        "dormitorios": "2 Dorm.",
+        "caracteristicas": [
+            "Pileta",
+            "Arboleda añosa",
+            "Quincho con baño"
+        ],
+        "imagenes": [
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_01_Ejercito_de_los_Andes_1.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_02_Ejercito_de_los_Andes_2.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_03_Ejercito_de_los_Andes_3.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_04_Ejercito_de_los_Andes_4.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_05_Ejercito_de_los_Andes_5.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_06_Ejercito_de_los_Andes_6.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_07_Ejercito_de_los_Andes_7.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_08_Ejercito_de_los_Andes_8.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_09_Ejercito_de_los_Andes_9.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_10_Ejercito_de_los_Andes_10.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_11_Ejercito_de_los_Andes_11.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_12_Ejercito_de_los_Andes_12.jpg",
+            "assets/venta/casas-quinta/Ejercito de los andes/limpia_13_Ejercito_de_los_Andes_13.jpg"
         ],
         "destacada": false,
         "orden": 39
