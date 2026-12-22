@@ -1,6 +1,6 @@
 /**
  * Archivo con las propiedades de la cartelera
- * Catálogo de propiedades (Activas: 38, Dadas de baja: 6)
+ * Catálogo de propiedades (Activas: 37, Dadas de baja: 7)
  */
 const properties = [
     {
@@ -1226,44 +1226,6 @@ const properties = [
         "orden": 35
     },
     {
-        "id": "prop-53",
-        "activa": true,
-        "operacion": "EN ALQUILER",
-        "titulo": "Casa En Alquiler De La Amistad",
-        "ubicacion": "De la Amistad, Pontevedra",
-        "precio": "$ 1.000.000 / mes",
-        "superficie": "",
-        "ambientes": "4 Amb.",
-        "dormitorios": "3 Dorm.",
-        "caracteristicas": [
-            "Cochera Techada",
-            "Patio Trasero",
-            "Cuarto de Guardado"
-        ],
-        "imagenes": [
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_01_1.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_02_2.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_03_3.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_04_4.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_05_5.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_06_6.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_07_7.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_08_8.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_09_9.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_10_10_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_11_11_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_12_12_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_13_13_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_14_14_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_15_15_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_16_16_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_17_17_16x9_4K.jpg",
-            "assets/alquiler/casas-quintas/DelaAMistad/limpia_18_18_16x9_4K.jpg"
-        ],
-        "destacada": false,
-        "orden": 36
-    },
-    {
         "id": "prop-54",
         "activa": true,
         "operacion": "EN VENTA",
@@ -1290,7 +1252,7 @@ const properties = [
             "assets/venta/terrenos/DelValparaisoCartelera/limpia_09_9_16x9_4K.jpg"
         ],
         "destacada": false,
-        "orden": 37
+        "orden": 36
     },
     {
         "id": "prop-55",
@@ -1344,6 +1306,44 @@ const properties = [
             "assets/venta/casas-quinta/Cevallos/limpia_33_33.jpg",
             "assets/venta/casas-quinta/Cevallos/limpia_34_34.jpg",
             "assets/venta/casas-quinta/Cevallos/limpia_35_35.jpg"
+        ],
+        "destacada": false,
+        "orden": 37
+    },
+    {
+        "id": "prop-53",
+        "activa": false,
+        "operacion": "EN ALQUILER",
+        "titulo": "Casa En Alquiler De La Amistad",
+        "ubicacion": "De la Amistad, Pontevedra",
+        "precio": "$ 1.000.000 / mes",
+        "superficie": "",
+        "ambientes": "4 Amb.",
+        "dormitorios": "3 Dorm.",
+        "caracteristicas": [
+            "Cochera Techada",
+            "Patio Trasero",
+            "Cuarto de Guardado"
+        ],
+        "imagenes": [
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_01_1.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_02_2.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_03_3.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_04_4.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_05_5.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_06_6.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_07_7.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_08_8.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_09_9.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_10_10_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_11_11_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_12_12_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_13_13_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_14_14_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_15_15_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_16_16_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_17_17_16x9_4K.jpg",
+            "assets/alquiler/casas-quintas/DelaAMistad/limpia_18_18_16x9_4K.jpg"
         ],
         "destacada": false,
         "orden": 38
